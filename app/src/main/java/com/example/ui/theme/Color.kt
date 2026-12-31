@@ -1,0 +1,26 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val NavyDark = Color(0xFF102A43)
+val NavyDeep = Color(0xFF0B1E31)
+val PrimaryBlue = Color(0xFF164E78)
+val PrimaryBlueLight = Color(0xFFE6F0F8)
+val AccentGold = Color(0xFFE5B93F)
+val AccentGoldSoft = Color(0xFFFDF6DF)
+val AccentGoldDark = Color(0xFF9C7611)
+val SurfaceWhite = Color(0xFFFFFFFF)
+val BackgroundLight = Color(0xFFF5F7FA)
+val SurfaceMuted = Color(0xFFEDF2F7)
+val BorderSubtle = Color(0xFFDCE4EC)
+val TextPrimary = Color(0xFF102A43)
+val TextSecondary = Color(0xFF4F6478)
+val TextMuted = Color(0xFF7B8FA3)
+val SuccessGreen = Color(0xFF16A36A)
+val SuccessGreenSoft = Color(0xFFE6F7F0)
+val ErrorRed = Color(0xFFDC3545)
+val ErrorRedSoft = Color(0xFFFCECEE)
+val WarningAmber = Color(0xFFD97706)
+val WarningAmberSoft = Color(0xFFFEF3E2)
+val WaveBlue = Color(0xFF1DC4FF)
+val OrangeMoneyBrand = Color(0xFFFF7900)

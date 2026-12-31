@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="jappale_navy">#FF102A43</color>
+    <color name="jappale_blue">#FF164E78</color>
+    <color name="jappale_gold">#FFE5B93F</color>
+    <color name="jappale_white">#FFFFFFFF</color>
+    <color name="jappale_background">#FFF5F7FA</color>
+    <color name="jappale_success">#FF16A36A</color>
+    <color name="jappale_error">#FFDC3545</color>
+</resources>

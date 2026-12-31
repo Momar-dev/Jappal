@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="database" path="jappale.db" />
+    <exclude domain="database" path="jappale.db-wal" />
+    <exclude domain="database" path="jappale.db-shm" />
+    <exclude domain="file" path="datastore/" />
+    <exclude domain="file" path="receipts/" />
+    <exclude domain="file" path="reports/" />
+</full-backup-content>
