@@ -1,6 +1,5 @@
 {
   "name": "JÀPPALE",
   "description": "Application Android de gestion associative pour le Sénégal : membres, cotisations en FCFA, paiements vérifiés, reçus PDF, retards, dépenses et rapports.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "requestFramePermissions": []
 }
